@@ -3,7 +3,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import it from 'node:test';
 
-it('each research run has one complete static page and timestamped stories', async () => {
+await it('each research run has one complete static page and timestamped stories', async () => {
   const sourceDir = 'src/content/articles';
   const names = (await readdir(sourceDir)).filter((name) =>
     name.endsWith('.md'),
