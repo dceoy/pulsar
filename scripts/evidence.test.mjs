@@ -8,12 +8,12 @@ import { validateArticles, validateEvidence } from './evidence.mjs';
 const citation = '[Source](https://example.com/source)';
 const valid = `# Article\n\nA finding ${citation}.\n\n## Sources\n\n- ${citation}\n`;
 
-it('every article has traceable in-text citations and a Sources section', async () => {
+await it('every article has traceable in-text citations and a Sources section', async () => {
   await validateArticles('src/content/articles');
 });
 
 for (const filename of ['example.md', '2026/october/example.md']) {
-  it(`validates article citations at ${filename}`, async (t) => {
+  await it(`validates article citations at ${filename}`, async (t) => {
     const directory = await mkdtemp(join(tmpdir(), 'pulsar-evidence-'));
     t.after(() => rm(directory, { recursive: true, force: true }));
     const path = join(directory, filename);
@@ -60,12 +60,12 @@ for (const { name, markdown, error } of [
     error: /cite at least one listed source/u,
   },
 ]) {
-  it(name, async () => {
+  await it(name, async () => {
     await assert.rejects(validateEvidence(markdown, 'fixture.md'), error);
   });
 }
 
-it('a later section does not invalidate a complete Sources section', async () => {
+await it('a later section does not invalidate a complete Sources section', async () => {
   await validateEvidence(
     `${valid}\n## Appendix\n\n- Additional context\n`,
     'fixture.md',
