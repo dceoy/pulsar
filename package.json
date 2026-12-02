@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "katex": "0.19.1",
     "markdownlint": "0.42.2",
     "markdownlint-cli2": "0.24.2",
@@ -39,8 +39,8 @@
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2008",
     "prettier": "3.10.1",
-    "typescript": "6.0.3",
-    "wrangler": "4.167.0"
+    "typescript": "7.0.2",
+    "wrangler": "4.168.0"
   },
   "devEngines": {
     "runtime": {
