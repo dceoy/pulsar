@@ -37,9 +37,9 @@
     "markdownlint-cli2": "0.24.2",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.1",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "wrangler": "4.168.0"
   },
   "devEngines": {
