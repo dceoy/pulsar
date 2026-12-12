@@ -23,3 +23,8 @@ updates:
       npm-dependencies:
         patterns:
           - '*'
+    # @astrojs/check 0.9.12 requires the TypeScript 6.x programmatic API;
+    # TypeScript 7.x (native) does not expose it yet (withastro/roadmap#1321).
+    ignore:
+      - dependency-name: typescript
+        versions: ['>=7.0.0']
