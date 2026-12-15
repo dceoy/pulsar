@@ -35,12 +35,12 @@
     "katex": "0.19.1",
     "markdownlint": "0.42.2",
     "markdownlint-cli2": "0.24.2",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "wrangler": "4.171.0"
+    "wrangler": "4.171.1"
   },
   "devEngines": {
     "runtime": {
