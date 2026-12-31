@@ -44,7 +44,7 @@ importers:
         version: 0.25.0(supports-color@10.2.2)
       node:
         specifier: runtime:>=24.22.1
-        version: runtime:27.0.0-alpha.0.5.0
+        version: runtime:27.0.0-alpha.0.6.0
       oxfmt:
         specifier: 0.84.0
         version: 0.84.0(@astrojs/compiler-rs@0.6.0)
@@ -2393,7 +2393,7 @@ packages:
   node-mock-http@1.0.5:
     resolution: {integrity: sha512-KQyt/wLjG3TAc7DOUhpqWzgd4ERxR80JOlTK5VE5R1S12IaPVN5qkj4klBce9HPG1Njuup4Sb5bljaT34lIyjw==}
 
-  node@runtime:27.0.0-alpha.0.5.0:
+  node@runtime:27.0.0-alpha.0.6.0:
     resolution:
       type: variations
       variants:
@@ -2401,9 +2401,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-Ur3p/HsVxreQNuFkw8hXDRQr4dUXsQLr2vlwuA/wLAU=
+            integrity: sha256-oh84QCgigWgVlDMFYy648rPhjcHjK+D6Q3uoIQeY9hA=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -2411,9 +2411,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-ma8/W8aoAZ7nNh+QVZ97n2uvih43RkDiFbTTvB2HqCQ=
+            integrity: sha256-pdK3tvntb/5FXtYc/WCP2jcAueq4ura62TciRMEOBks=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -2421,9 +2421,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-csetWlTNg914J0KbIsLDOH5HQ3aUTsB1n0Y70Uopt2o=
+            integrity: sha256-tjk47j7pj7RjQv5yxPHZAWueivJAZVpmZG4kvEchejo=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -2431,9 +2431,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-sFENRxM0Sdb1N1fz0exVMtXS/X7WLqtfo6bGvrvuIuE=
+            integrity: sha256-Q5alzg4Ch6o2U5LIpeNf+/imkscISGP8aPbCvWWb0pw=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -2441,9 +2441,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-kj+1xBmu/fJy6dFIuEQhIGBM97QHiVsTBxOrPF18D5I=
+            integrity: sha256-qinXRDt6dogKH2NYhbyDsdMaTSWfDA18fqHRW35oBVs=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -2451,9 +2451,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-dELIvBUdprt9I/11nfeYj7clc+tUX9oXvg0uDa1hxnw=
+            integrity: sha256-KG/Ig/SjB+eVuCCr7OCw7wV1Fw4wOJ4hvBIsmME6fM4=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -2462,9 +2462,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-maOjL/XmGKmVyfqzxgSw2rvsqVhgx2e6vPLsEG+NTDc=
+            integrity: sha256-0A7gumt0P5Dl5fAKAE/VOhJKKqfuPZe9QWAcaIj5gUU=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -2472,10 +2472,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-Exg5YR9H07J+oQCt5YPdRGXd/iqZebtLMKTm3wq4oMY=
-            prefix: node-v27.0.0-alpha.0.5.0-win-arm64
+            integrity: sha256-D0MgVxGggW6A7CbzZjXMmNKSmCt+htFY5uPfo8pztcw=
+            prefix: node-v27.0.0-alpha.0.6.0-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-arm64.zip
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -2483,14 +2483,14 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-srY+msC1J/siFQ243+5dzjAT6e2UlBaUYh2ghXoLBLE=
-            prefix: node-v27.0.0-alpha.0.5.0-win-x64
+            integrity: sha256-rKiA5PVnL+cEQgHkt2mxVPDE0gkj6Jd1eHhpgOBOIHc=
+            prefix: node-v27.0.0-alpha.0.6.0-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-x64.zip
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.6.0/node-v27.0.0-alpha.0.6.0-win-x64.zip
           targets:
             - cpu: x64
               os: win32
-    version: 27.0.0-alpha.0.5.0
+    version: 27.0.0-alpha.0.6.0
     hasBin: true
 
   normalize-path@3.0.0:
@@ -5680,7 +5680,7 @@ snapshots:
 
   node-mock-http@1.0.5: {}
 
-  node@runtime:27.0.0-alpha.0.5.0: {}
+  node@runtime:27.0.0-alpha.0.6.0: {}
 
   normalize-path@3.0.0: {}
 
